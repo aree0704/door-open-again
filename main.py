@@ -2,11 +2,11 @@
 
 import os
 import sys
+import unicodedata
 
 LINE = (
-    "You put a DO NOT EAT note on the cheesecake. "
-    "You live alone, so I took it personally. "
-    'Then at midnight you got a fork and told the note, "Nobody tells me what to do."'
+    "Four times this week you've taken the chicken out, ordered pizza, and put it back. "
+    "The chicken thinks it's something it said."
 )
 
 LIMIT = 280
@@ -20,6 +20,14 @@ def problem(line):
         return "the entry must be one line"
     if len(line) > LIMIT:
         return f"the line has {len(line)} characters, the limit is {LIMIT}"
+    if any(unicodedata.category(char).startswith("C") for char in line):
+        return "the line holds a control or invisible character"
+    if line != line.strip() or "  " in line:
+        return "the line has stray spaces"
+    if not line.endswith("."):
+        return "the line must end with a full stop"
+    if "@" in line or "://" in line or "www." in line.lower():
+        return "the line holds a link or a handle"
     return None
 
 

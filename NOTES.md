@@ -252,3 +252,30 @@ You've complained about my humming for nine years. Last week I stopped for one m
 Four times you've taken the chicken out for dinner, ordered pizza, and put it back. It thinks it's something it said.
 Every time your mother visits, you fill me with vegetables. I hate lying to that woman.
 You'd never throw away good food, so you leave it with me until it's bad.
+
+## Revision 2: what the blind readers said
+
+This replaces "Why the final one" above. The entrant's planning assistant asked the readers; the numbers are as reported to this session. A lower mean place is better.
+
+| Joke | Round 1: six readers, 11 lines | Round 2: six new readers, 7 jokes |
+|---|---|---|
+| The humming and payday | 2.5, first | 3.5, third |
+| The mother and the vegetables | 3.7, second | 2.8, second (but fifth and seventh with two readers) |
+| The chicken | 3.8, third | 2.5, first (never lower than third) |
+| The cheesecake note, my first choice | 5.0, fourth | not reported |
+| Stand-in: "I'm a fridge, not Netflix" | tenth | not reported |
+
+The margins are small. The chicken was chosen because it is the steadiest: nobody disliked it. The reason given was a surprising, very human last clause.
+
+**Why my first line lost.** The readers' reasons for it were not passed on, so this is my own reading. It was the longest of the ten and needed three steps before the laugh. By the end the fridge is only a witness. I had written down both faults and still put it first. I also placed the chicken eighth and called it "a little cute". The hurt feelings I marked down were what the readers liked.
+
+**The last change of wording.** The line came back as "you've taken out the chicken, ordered pizza, and put it back".
+
+- "taken the chicken out": taken, by 1. "Out" and "back" answer each other, it no longer suggests takeout, and it sounds faintly like a date, which prepares "something it said".
+- without "this week": rejected. The week is what makes four times absurd.
+- "put the chicken back. It thinks it's something it said": rejected. Three times "it" in the last sentence blurs the punch.
+- "Now the chicken thinks": rejected, a word that adds nothing.
+
+The readers did not see this exact order of words, only the same joke.
+
+Final: Four times this week you've taken the chicken out, ordered pizza, and put it back. The chicken thinks it's something it said.

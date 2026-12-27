@@ -9,6 +9,22 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / ".work"
 
+sys.dont_write_bytecode = True
+sys.path.insert(0, str(ROOT))
+from main import LINE, problem  # noqa: E402
+
+# Lines that main.py must refuse to write.
+BAD_LINES = {
+    "blank": "   ",
+    "two lines": "One.\nTwo.",
+    "too long": "a" * 280 + ".",
+    "control character": "The chicken\x07 knows.",
+    "stray space": "The chicken knows. ",
+    "no full stop": "The chicken knows",
+    "link": "See https://example.com.",
+    "handle": "Ask @chicken.",
+}
+
 
 def run(name):
     folder = WORK / name
@@ -31,7 +47,11 @@ def main():
         "not blank": bool(text.strip()),
         "one line": len(text.splitlines()) == 1,
         "no line break at the end": text == text.rstrip(),
+        "the file holds the line in main.py": text == LINE,
+        "main.py accepts its own line": problem(LINE) is None,
     }
+    for name, line in BAD_LINES.items():
+        checks[f"main.py refuses: {name}"] = problem(line) is not None
     for name, passed in checks.items():
         print("ok  " if passed else "FAIL", name)
     print(f"{len(text)} characters: {text}")

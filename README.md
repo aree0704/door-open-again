@@ -6,11 +6,13 @@
 
 ## The line
 
-> You put a DO NOT EAT note on the cheesecake. You live alone, so I took it personally. Then at midnight you got a fork and told the note, "Nobody tells me what to do."
+> Four times this week you've taken the chicken out, ordered pizza, and put it back. The chicken thinks it's something it said.
 
 ## How it was made
 
-An AI agent wrote 70 lines from 18 grievances a fridge might have, cut them to 16, and rewrote each of those three ways. It compared the best eight in pairs, funny first, then human, then original, and changed the best two one phrase at a time. All the lines, the cuts and the reasons are in `NOTES.md`.
+An AI agent wrote 70 lines from 18 grievances a fridge might have, cut them to 16, and rewrote each of those three ways. It compared the best eight in pairs, funny first, then human, then original, and made a ranked shortlist of ten.
+
+The entrant's planning assistant then asked two rounds of six blind readers. The agent's own first choice came fourth. The chicken came third in the first round and first in the second, where no reader put it lower than third, so it became the entry. Its wording was polished once more after that. All the lines, the cuts and the reasons are in `NOTES.md`.
 
 ## How to run it
 
